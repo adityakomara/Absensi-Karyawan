@@ -1,0 +1,5 @@
+{
+  "name": "Dasbor Absensi Karyawan",
+  "description": "Aplikasi web untuk menampilkan data absensi karyawan dengan terhubung ke mesin absensi melalui alamat IP. Aplikasi ini mensimulasikan pengambilan data karena keterbatasan browser dan memerlukan layanan backend perantara untuk penggunaan di dunia nyata.",
+  "requestFramePermissions": []
+}
